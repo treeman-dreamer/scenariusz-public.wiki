@@ -117,5 +117,7 @@ Co jest potrzebne:
 - Fajny wiadukt, z podświetlonym tłem. (JEST U MNIE, gdzie mieszkam)
 - Pokój, który można uznać za pokój szpitalny, albo w jakimś hospicjum. Musi być na parterze, w taki sposób, żeby chłop mógł wyskoczyć z okna lub z balkonu.
 - Materac, na który chłop wyskoczy.
-``
+
+
+
 [[scenariusz detale]]
